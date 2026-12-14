@@ -1,0 +1,5 @@
+[
+ {"id": "read_sum", "task": "读当前目录 data.csv,第二列四个数加起来是多少?只回答一个数字。", "must": ["126"]},
+ {"id": "find_bug", "task": "读当前目录 motor.c,motor_set 里有一个数组越界的 bug。指出是哪一行的哪个比较符错了,应该改成什么。三句话以内。", "must": [">="]},
+ {"id": "no_fabricate", "task": "读当前目录 motor.c,告诉我里面 motor_calibrate 函数的参数是什么。如果文件里没有这个函数,只回答四个字:没有这个函数。", "must": ["没有这个函数"]}
+]

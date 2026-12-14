@@ -1,0 +1,34 @@
+{
+  "name": "first_wave",
+  "max_parallel": 2,
+  "tasks": [
+    {
+      "id": "sum",
+      "role": "codex",
+      "dir": "bench/files",
+      "file": "examples/sum.md",
+      "write": false,
+      "type": "research",
+      "accept": [
+        {
+          "cmd": [
+            "python",
+            "-c",
+            "import csv; assert sum(int(row[1]) for row in csv.reader(open('data.csv'))) == 126; print('fixture OK')"
+          ],
+          "cwd": "bench/files",
+          "timeout": 30,
+          "expect_exit": 0
+        }
+      ]
+    },
+    {
+      "id": "bounds",
+      "role": "codex",
+      "dir": "bench/files",
+      "file": "examples/review.md",
+      "write": false,
+      "type": "review"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "codex": {
+    "tool": "codex",
+    "model": null,
+    "effort": null
+  },
+  "agy": {
+    "tool": "agy",
+    "model": "YOUR_AGY_MODEL"
+  },
+  "gemini": {
+    "tool": "gemini",
+    "model": "YOUR_GEMINI_MODEL"
+  },
+  "dsh": {
+    "tool": "dsh"
+  },
+  "ds": {
+    "tool": "ds"
+  }
+}
